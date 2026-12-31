@@ -6,7 +6,7 @@ A lightweight, automated market intelligence feed that pulls real financial news
 
 **[Open the live feed](https://kelevyfive.github.io/sptmktintl/)**
 
-When daily updates are turned on, the feed updates every day at 7:30 AM EDT with real market data from 5 sources.
+The feed updates automatically every day at 7:30 AM EDT with real market data from 5 sources.
 
 ### Automation control
 

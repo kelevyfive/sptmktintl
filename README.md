@@ -4,9 +4,9 @@ A lightweight, automated market intelligence feed that pulls real financial news
 
 ## View the live feed
 
-**[Open the live feed](https://kel5star.github.io/sptmktintl/)**
+**[Open the live feed](https://kelevyfive.github.io/sptmktintl/)**
 
-The feed updates automatically every day at 7:30 AM EDT with real market data from 5 sources.
+When daily updates are turned on, the feed updates every day at 7:30 AM EDT with real market data from 5 sources.
 
 ### Automation control
 
@@ -27,7 +27,7 @@ The workflow can be paused/resumed anytime without deleting or breaking anything
 Clone the repo and run locally:
 
 ```bash
-git clone https://github.com/kel5star/sptmktintl.git
+git clone https://github.com/kelevyfive/sptmktintl.git
 cd sptmktintl
 node serve.js
 ```

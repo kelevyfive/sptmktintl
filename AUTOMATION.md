@@ -1,24 +1,18 @@
 # Controlling the Automated Feed Updates
 
-The feed updates automatically every day at **7:30 AM EDT** via GitHub Actions. You can turn this on/off as needed.
+Daily updates run at **7:30 AM EDT** (6:30 AM EST) via GitHub Actions. They are **off** until you turn them on.
+
+## Turn ON automation (start daily updates)
+
+1. In the repository, go to **Settings** → **Secrets and variables** → **Actions**
+2. Open the **Variables** tab (not Secrets)
+3. Click **New repository variable**
+4. Name: `ENABLE_AUTO_FETCH`, value: `true`
+5. Click **Add variable**
 
 ## Turn OFF automation (pause daily updates)
 
-1. Go to your repository: **https://github.com/YOUR_USERNAME/sptmktintl**
-2. Click **Settings** → **Secrets and variables** → **Actions**
-3. Click **New repository secret**
-4. Name: `ENABLE_AUTO_FETCH`
-5. Value: `false`
-6. Click **Add secret**
-
-The workflow will still exist and can be manually triggered, but daily automatic runs will stop.
-
-## Turn ON automation (resume daily updates)
-
-1. Go to **Settings** → **Secrets and variables** → **Actions**
-2. Find `ENABLE_AUTO_FETCH`
-3. Click the trash icon to delete it
-4. Automatic daily runs will resume
+Delete that variable, or set it to `false`. You can still run a fetch by hand.
 
 ## Manually trigger a fetch (anytime)
 
@@ -36,7 +30,7 @@ Go to **Actions** tab → **Daily Market Data Fetch**
 
 - **Green checkmarks** = Successful daily runs
 - **Red X** = Run failed (check logs for errors)
-- **Skipped** = Automation is disabled via `ENABLE_AUTO_FETCH = false`
+- **Skipped** = Daily updates are off
 
 ## Why would you disable automation?
 
@@ -47,4 +41,4 @@ Go to **Actions** tab → **Daily Market Data Fetch**
 
 ## Default behavior
 
-If you don't set `ENABLE_AUTO_FETCH`, automation is **ON** by default. Only create the secret to disable it.
+If you don't set the `ENABLE_AUTO_FETCH` variable, daily updates are **OFF**. An older secret with the same name is ignored.

@@ -377,6 +377,12 @@ async function main() {
     }
   }
 
+  // Old stories are dropped by age, so without this an outage could publish an
+  // empty feed.
+  if (fresh.length === 0) {
+    throw new Error("Every source failed; stored feed left unchanged.\n" + logLines.join("\n"));
+  }
+
   const merged = mergeAndPrune(existingItems, fresh).map(tagExchanges);
   writeOutputs(merged, new Date().toISOString());
   logLines.push(`Total items after merge/prune: ${merged.length} (retention ${RETENTION_DAYS}d, cap ${MAX_ITEMS})`);

@@ -4,9 +4,9 @@ A lightweight, automated market intelligence feed that pulls real financial news
 
 ## View the live feed
 
-**[Open the live feed](https://kel5star.github.io/sptmktintl/)**
+**[Open the live feed](https://kelevyfive.github.io/sptmktintl/)**
 
-The feed updates automatically every day at 7:30 AM EDT with real market data from 5 sources.
+When daily updates are turned on, the feed updates every day at 7:30 AM EDT with real market data from 5 sources.
 
 ### Automation control
 
@@ -27,7 +27,7 @@ The workflow can be paused/resumed anytime without deleting or breaking anything
 Clone the repo and run locally:
 
 ```bash
-git clone https://github.com/kel5star/sptmktintl.git
+git clone https://github.com/kelevyfive/sptmktintl.git
 cd sptmktintl
 node serve.js
 ```
@@ -70,6 +70,7 @@ See `fetch.js` for detailed patterns on how each source type is integrated.
 
 - **`fetch.js`** — Daily fetcher that pulls from all 5 sources, parses/classifies data, merges with existing `live-data.json`, outputs `live-data.js` for the frontend
 - **`classify.js`** — Keyword-based country/sector/industry/news-type tagger (no AI, free, always works)
+- **`exchanges.js`** — Stock-exchange tagger behind the exchange filters; `node retag.js` re-applies it to stored stories without fetching
 - **`app.js`** — Frontend renderer: loads `live-data.js`, filters/groups by country/sector/industry, renders the UI
 - **`index.html`, `styles.css`** — Static UI
 - **`.github/workflows/fetch-data.yml`** — GitHub Actions workflow that runs `fetch.js` daily at 7:30 AM EDT and publishes to GitHub Pages

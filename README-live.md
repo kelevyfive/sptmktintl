@@ -44,7 +44,8 @@ rather than relying on "personal use" as legal cover.
 
 ## Known limitations
 
-- **Exchange is "n/a" for almost everything.** There's no free company→stock-exchange lookup wired in, so the "NGX / JSE / GSE" filter pills won't have much to filter by yet. The country/sector/industry axes work; exchange doesn't, for now.
+- **Most stories have no exchange.** `exchanges.js` tags a story only when it names an exchange, a country's stock market, or a company on its hand-kept list of listed companies. It never guesses from the country. Most of the feed is politics, macro data and general news, so expect roughly one story in ten to be tagged. A filter button appears only for exchanges that have at least one story.
+- **The company list needs upkeep.** Listings were checked on 2026-12-31. After editing `exchanges.js`, run `node test-exchanges.js`, then `node retag.js` to re-tag the stories already stored without fetching new ones.
 - **Classification is approximate.** A keyword hit on "oil" will tag an unrelated story as Energy if "oil" appears in any context (this actually happened during testing — a Brazil hair-recycling story got picked up because of "oil spills"). The relevance filter and category rules in `classify.js` are tuned to reduce this, not eliminate it.
 - **Data-API items don't update often.** World Bank/BLS figures change monthly or yearly, not every 45 minutes — you'll see the same items persist with their original "first seen" timestamp until the underlying number actually changes.
 

@@ -22,7 +22,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/29/us-due-to-cut-off-uae-branches-of-egypts-banque-misr-over-iran-ties/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-29T14:16:11.000Z"
+    "publishedAt": "2026-08-29T14:16:11.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/28/guinea-france-joins-calls-for-transparent-investigation-into-mass-grave/",
@@ -39,7 +40,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/28/guinea-france-joins-calls-for-transparent-investigation-into-mass-grave/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-28T19:28:50.000Z"
+    "publishedAt": "2026-08-28T19:28:50.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/28/kenyan-police-fire-teargas-to-disperse-protesting-small-scale-traders/",
@@ -56,7 +58,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/28/kenyan-police-fire-teargas-to-disperse-protesting-small-scale-traders/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-28T18:21:19.000Z"
+    "publishedAt": "2026-08-28T18:21:19.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/28/six-months-into-iran-war-there-is-no-end-in-sight-to-the-conflict/",
@@ -73,13 +76,14 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/28/six-months-into-iran-war-there-is-no-end-in-sight-to-the-conflict/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-28T15:55:34.000Z"
+    "publishedAt": "2026-08-28T15:55:34.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/429127/kcb-equity-absa-cut-bad-loans-as-kenya-bank-profits-soar/",
     "country": "Kenya",
     "countryCode": "KE",
-    "exchange": "n/a",
+    "exchange": "NSE Kenya",
     "sector": "Financials",
     "industry": "Banking",
     "newsType": "Macro Data",
@@ -90,7 +94,10 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/429127/kcb-equity-absa-cut-bad-loans-as-kenya-bank-profits-soar/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-28T14:44:26.000Z"
+    "publishedAt": "2026-08-28T14:44:26.000Z",
+    "exchanges": [
+      "NSE Kenya"
+    ]
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/28/un-and-partners-strengthen-ebola-preparedness-in-south-sudan-border-town/",
@@ -107,7 +114,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/28/un-and-partners-strengthen-ebola-preparedness-in-south-sudan-border-town/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-28T14:04:51.000Z"
+    "publishedAt": "2026-08-28T14:04:51.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/28/un-chief-says-additional-11-billion-urgently-needed-to-fight-ebola-outbreak/",
@@ -124,7 +132,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/28/un-chief-says-additional-11-billion-urgently-needed-to-fight-ebola-outbreak/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-28T12:00:51.000Z"
+    "publishedAt": "2026-08-28T12:00:51.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/28/libya-energy-crisis-leaves-parts-of-oil-rich-country-struggling/",
@@ -141,7 +150,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/28/libya-energy-crisis-leaves-parts-of-oil-rich-country-struggling/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-28T10:50:53.000Z"
+    "publishedAt": "2026-08-28T10:50:53.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/28/agriculture-west-africa-seeks-to-speed-up-the-movement-of-seeds/",
@@ -158,13 +168,14 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/28/agriculture-west-africa-seeks-to-speed-up-the-movement-of-seeds/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-28T08:15:43.000Z"
+    "publishedAt": "2026-08-28T08:15:43.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428968/waemu-banking-shake-up-coris-bank-catches-ecobank-at-the-top/",
     "country": "Regional",
     "countryCode": "—",
-    "exchange": "n/a",
+    "exchange": "BRVM / GSE / NGX",
     "sector": "Financials",
     "industry": "Banking",
     "newsType": "Macro Data",
@@ -175,7 +186,12 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428968/waemu-banking-shake-up-coris-bank-catches-ecobank-at-the-top/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-28T05:00:00.000Z"
+    "publishedAt": "2026-08-28T05:00:00.000Z",
+    "exchanges": [
+      "BRVM",
+      "GSE",
+      "NGX"
+    ]
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/27/china-video-shows-mudslide-surging-through-gyirong-port/",
@@ -192,7 +208,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/27/china-video-shows-mudslide-surging-through-gyirong-port/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-27T18:02:11.000Z"
+    "publishedAt": "2026-08-27T18:02:11.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/27/qatars-foreign-minister-visits-tehran-as-efforts-to-ease-iran-us-crisis-continue/",
@@ -209,7 +226,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/27/qatars-foreign-minister-visits-tehran-as-efforts-to-ease-iran-us-crisis-continue/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-27T16:21:01.000Z"
+    "publishedAt": "2026-08-27T16:21:01.000Z",
+    "exchanges": []
   },
   {
     "id": "fed-https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260827a.htm",
@@ -226,7 +244,8 @@ var NEWS_ITEMS = [
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260827a.htm",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-27T15:00:00.000Z"
+    "publishedAt": "2026-08-27T15:00:00.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/27/gamescom-2026-opens-in-cologne-with-record-exhibitors-and-visitors/",
@@ -243,7 +262,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/27/gamescom-2026-opens-in-cologne-with-record-exhibitors-and-visitors/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-27T13:45:55.000Z"
+    "publishedAt": "2026-08-27T13:45:55.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/27/ecowas-will-the-eco-finally-become-a-reality-in-2027-business-africa/",
@@ -260,7 +280,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/27/ecowas-will-the-eco-finally-become-a-reality-in-2027-business-africa/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-27T13:38:33.000Z"
+    "publishedAt": "2026-08-27T13:38:33.000Z",
+    "exchanges": []
   },
   {
     "id": "bls-CUUR0000SA0-2026-M07",
@@ -277,7 +298,8 @@ var NEWS_ITEMS = [
     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-27T10:25:09.475Z"
+    "publishedAt": "2026-08-27T10:25:09.475Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428924/a-year-after-sidi-ould-tahs-departure-how-is-badea-faring/",
@@ -294,7 +316,8 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428924/a-year-after-sidi-ould-tahs-departure-how-is-badea-faring/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-27T09:54:55.000Z"
+    "publishedAt": "2026-08-27T09:54:55.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/27/nigerian-armed-groups-raise-nearly-6-million-in-ransoms-study-finds/",
@@ -311,7 +334,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/27/nigerian-armed-groups-raise-nearly-6-million-in-ransoms-study-finds/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-27T08:42:49.000Z"
+    "publishedAt": "2026-08-27T08:42:49.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428739/who-is-simphiwe-mehlomakulu-adnocs-partner-in-the-1bn-shell-south-africa-deal/",
@@ -328,7 +352,8 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428739/who-is-simphiwe-mehlomakulu-adnocs-partner-in-the-1bn-shell-south-africa-deal/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-27T05:00:00.000Z"
+    "publishedAt": "2026-08-27T05:00:00.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/26/senegalese-company-produces-first-africa-made-treatment-for-sickle-cell-disease/",
@@ -345,7 +370,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/26/senegalese-company-produces-first-africa-made-treatment-for-sickle-cell-disease/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-26T20:04:37.000Z"
+    "publishedAt": "2026-08-26T20:04:37.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428729/what-is-ghanas-goldbod-and-why-is-its-funding-model-under-pressure/",
@@ -362,13 +388,14 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428729/what-is-ghanas-goldbod-and-why-is-its-funding-model-under-pressure/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-26T15:06:00.000Z"
+    "publishedAt": "2026-08-26T15:06:00.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428888/nigerian-stocks-sink-as-investors-position-ahead-of-dangote-refinery-ipo/",
     "country": "Nigeria",
     "countryCode": "NG",
-    "exchange": "n/a",
+    "exchange": "NGX",
     "sector": "General",
     "industry": "General News",
     "newsType": "IPO",
@@ -379,7 +406,10 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428888/nigerian-stocks-sink-as-investors-position-ahead-of-dangote-refinery-ipo/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-26T14:34:50.000Z"
+    "publishedAt": "2026-08-26T14:34:50.000Z",
+    "exchanges": [
+      "NGX"
+    ]
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/26/its-the-people-who-suffer-cubans-decry-us-embargo-extension/",
@@ -396,7 +426,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/26/its-the-people-who-suffer-cubans-decry-us-embargo-extension/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-26T13:49:15.000Z"
+    "publishedAt": "2026-08-26T13:49:15.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/26/chinas-president-xi-to-hold-talks-with-egyptian-counterpart-in-cairo/",
@@ -413,13 +444,14 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/26/chinas-president-xi-to-hold-talks-with-egyptian-counterpart-in-cairo/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-26T12:20:29.000Z"
+    "publishedAt": "2026-08-26T12:20:29.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428816/exclusive-kenya-airways-weighs-fresh-foreign-debt-to-pave-way-for-strategic-investors/",
     "country": "Kenya",
     "countryCode": "KE",
-    "exchange": "n/a",
+    "exchange": "NSE Kenya",
     "sector": "Financials",
     "industry": "Banking",
     "newsType": "Macro Data",
@@ -430,13 +462,16 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428816/exclusive-kenya-airways-weighs-fresh-foreign-debt-to-pave-way-for-strategic-investors/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-26T08:50:33.000Z"
+    "publishedAt": "2026-08-26T08:50:33.000Z",
+    "exchanges": [
+      "NSE Kenya"
+    ]
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428726/yusuf-omari-absa-kenyas-steady-hand-in-a-bank-in-transition/",
     "country": "Kenya",
     "countryCode": "KE",
-    "exchange": "n/a",
+    "exchange": "NSE Kenya",
     "sector": "Financials",
     "industry": "Banking",
     "newsType": "Macro Data",
@@ -447,7 +482,10 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428726/yusuf-omari-absa-kenyas-steady-hand-in-a-bank-in-transition/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-26T06:00:00.000Z"
+    "publishedAt": "2026-08-26T06:00:00.000Z",
+    "exchanges": [
+      "NSE Kenya"
+    ]
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/25/washington-urges-countries-to-cut-economic-ties-with-tehran/",
@@ -464,7 +502,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/25/washington-urges-countries-to-cut-economic-ties-with-tehran/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-25T20:40:51.000Z"
+    "publishedAt": "2026-08-25T20:40:51.000Z",
+    "exchanges": []
   },
   {
     "id": "fed-https://www.federalreserve.gov/newsevents/pressreleases/monetary20260825a.htm",
@@ -481,7 +520,8 @@ var NEWS_ITEMS = [
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260825a.htm",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-25T18:00:00.000Z"
+    "publishedAt": "2026-08-25T18:00:00.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/25/uganda-investigations-into-former-speaker-of-the-house-dropped/",
@@ -498,7 +538,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/25/uganda-investigations-into-former-speaker-of-the-house-dropped/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-25T17:02:45.000Z"
+    "publishedAt": "2026-08-25T17:02:45.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428723/south-africas-anc-local-election-test-rivals-defections-and-the-generational-shift/",
@@ -515,7 +556,8 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428723/south-africas-anc-local-election-test-rivals-defections-and-the-generational-shift/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-25T14:45:03.000Z"
+    "publishedAt": "2026-08-25T14:45:03.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428691/coming-to-a-farm-near-you-the-14trn-el-nino-climate-shock/",
@@ -532,7 +574,8 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428691/coming-to-a-farm-near-you-the-14trn-el-nino-climate-shock/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-25T13:50:03.000Z"
+    "publishedAt": "2026-08-25T13:50:03.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428673/niger-reclaims-its-uranium-as-legal-battles-with-orano-goviex-mount/",
@@ -549,7 +592,8 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428673/niger-reclaims-its-uranium-as-legal-battles-with-orano-goviex-mount/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-25T12:02:32.000Z"
+    "publishedAt": "2026-08-25T12:02:32.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/25/drc-opposition-urges-tshisekedi-to-abandon-constitutional-changes/",
@@ -566,13 +610,14 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/25/drc-opposition-urges-tshisekedi-to-abandon-constitutional-changes/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-25T05:51:21.000Z"
+    "publishedAt": "2026-08-25T05:51:21.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428551/nigeria-and-ghana-power-mtn-rebound-as-cash-flows-back-to-johannesburg/",
     "country": "South Africa",
     "countryCode": "ZA",
-    "exchange": "n/a",
+    "exchange": "JSE",
     "sector": "Utilities",
     "industry": "Power Generation",
     "newsType": "Macro Data",
@@ -583,7 +628,10 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428551/nigeria-and-ghana-power-mtn-rebound-as-cash-flows-back-to-johannesburg/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-24T15:20:00.000Z"
+    "publishedAt": "2026-08-24T15:20:00.000Z",
+    "exchanges": [
+      "JSE"
+    ]
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428524/ethiopia-why-625m-within-nine-days-cannot-close-the-dollar-gap/",
@@ -600,7 +648,8 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428524/ethiopia-why-625m-within-nine-days-cannot-close-the-dollar-gap/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-24T12:00:00.000Z"
+    "publishedAt": "2026-08-24T12:00:00.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428513/cameroon-is-paul-biya-indifferent-to-the-markets/",
@@ -617,7 +666,8 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428513/cameroon-is-paul-biya-indifferent-to-the-markets/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-24T11:30:00.000Z"
+    "publishedAt": "2026-08-24T11:30:00.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/24/four-arrested-as-elephant-deaths-in-kenyas-amboseli-ecosystem-rise-to-18/",
@@ -634,7 +684,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/24/four-arrested-as-elephant-deaths-in-kenyas-amboseli-ecosystem-rise-to-18/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-24T10:44:26.000Z"
+    "publishedAt": "2026-08-24T10:44:26.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/24/iran-announces-major-gas-discovery-in-southern-province/",
@@ -651,7 +702,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/24/iran-announces-major-gas-discovery-in-southern-province/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-24T10:37:34.000Z"
+    "publishedAt": "2026-08-24T10:37:34.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428500/us-africa-week-ahead-nigeria-next-steps-iran-sanctions-and-ghana-investment-summit/",
@@ -668,7 +720,8 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428500/us-africa-week-ahead-nigeria-next-steps-iran-sanctions-and-ghana-investment-summit/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-24T10:30:00.000Z"
+    "publishedAt": "2026-08-24T10:30:00.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/24/drc-m23-agree-peace-roadmap-as-doha-talks-seek-to-regain-momentum/",
@@ -685,7 +738,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/24/drc-m23-agree-peace-roadmap-as-doha-talks-seek-to-regain-momentum/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-24T08:49:12.000Z"
+    "publishedAt": "2026-08-24T08:49:12.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428434/ghanas-opposition-npp-turns-to-coka-to-rescue-its-leaking-ashanti-fortress/",
@@ -702,7 +756,8 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428434/ghanas-opposition-npp-turns-to-coka-to-rescue-its-leaking-ashanti-fortress/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-24T08:00:00.000Z"
+    "publishedAt": "2026-08-24T08:00:00.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428425/how-subomi-baloguns-four-sons-are-expanding-the-familys-influence-across-nigeria/",
@@ -719,7 +774,8 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428425/how-subomi-baloguns-four-sons-are-expanding-the-familys-influence-across-nigeria/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-24T06:00:00.000Z"
+    "publishedAt": "2026-08-24T06:00:00.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428338/barrick-resolute-b2gold-malis-gold-production-makes-a-comeback/",
@@ -736,7 +792,8 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428338/barrick-resolute-b2gold-malis-gold-production-makes-a-comeback/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-24T05:00:00.000Z"
+    "publishedAt": "2026-08-24T05:00:00.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/23/ebola-artisanal-miners-keep-digging-for-gold-despite-virus-risk/",
@@ -753,7 +810,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/23/ebola-artisanal-miners-keep-digging-for-gold-despite-virus-risk/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-23T15:23:53.000Z"
+    "publishedAt": "2026-08-23T15:23:53.000Z",
+    "exchanges": []
   },
   {
     "id": "bls-LNS14000000-2026-M07",
@@ -770,7 +828,8 @@ var NEWS_ITEMS = [
     "url": "https://data.bls.gov/timeseries/LNS14000000",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-23T02:01:22.694Z"
+    "publishedAt": "2026-08-23T02:01:22.694Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/22/sudan-farms-lie-barren-as-el-nino-leaves-nile-banks-dry/",
@@ -787,7 +846,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/22/sudan-farms-lie-barren-as-el-nino-leaves-nile-banks-dry/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-22T13:24:39.000Z"
+    "publishedAt": "2026-08-22T13:24:39.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428419/kenya-drops-plan-to-use-nif-for-stake-in-dangotes-lamu-refinery-eyes-500m-local-bond/",
@@ -804,7 +864,8 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428419/kenya-drops-plan-to-use-nif-for-stake-in-dangotes-lamu-refinery-eyes-500m-local-bond/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-21T14:25:51.000Z"
+    "publishedAt": "2026-08-21T14:25:51.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/21/south-african-police-arrest-five-people-in-37-million-drug-bust/",
@@ -821,7 +882,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/21/south-african-police-arrest-five-people-in-37-million-drug-bust/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-21T14:23:29.000Z"
+    "publishedAt": "2026-08-21T14:23:29.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/21/new-videos-show-deadly-landslide-burying-gold-miners-in-central-african-republic/",
@@ -838,7 +900,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/21/new-videos-show-deadly-landslide-burying-gold-miners-in-central-african-republic/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-21T13:48:32.000Z"
+    "publishedAt": "2026-08-21T13:48:32.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/20/drc-will-the-copper-export-ban-finally-deliver-mineral-sovereignty-business-africa/",
@@ -855,13 +918,14 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/20/drc-will-the-copper-export-ban-finally-deliver-mineral-sovereignty-business-africa/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-21T12:06:17.000Z"
+    "publishedAt": "2026-08-21T12:06:17.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428272/africas-biggest-ipos-5-landmark-listings-ahead-of-dangotes-5bn-refinery-float/",
     "country": "Regional",
     "countryCode": "—",
-    "exchange": "n/a",
+    "exchange": "NGX",
     "sector": "General",
     "industry": "General News",
     "newsType": "Macro Data",
@@ -872,7 +936,10 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428272/africas-biggest-ipos-5-landmark-listings-ahead-of-dangotes-5bn-refinery-float/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-21T12:00:00.000Z"
+    "publishedAt": "2026-08-21T12:00:00.000Z",
+    "exchanges": [
+      "NGX"
+    ]
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/21/belgian-university-suspends-academic-who-accused-arday-of-plagiarism/",
@@ -889,7 +956,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/21/belgian-university-suspends-academic-who-accused-arday-of-plagiarism/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-21T11:09:26.000Z"
+    "publishedAt": "2026-08-21T11:09:26.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/21/hungarys-lakes-and-rivers-hit-record-lows-as-severe-drought-deepens/",
@@ -906,7 +974,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/21/hungarys-lakes-and-rivers-hit-record-lows-as-severe-drought-deepens/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-21T10:54:54.000Z"
+    "publishedAt": "2026-08-21T10:54:54.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/21/new-protests-in-tunisia-calling-for-ousting-of-president-kais-saied/",
@@ -923,7 +992,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/21/new-protests-in-tunisia-calling-for-ousting-of-president-kais-saied/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-21T08:42:43.000Z"
+    "publishedAt": "2026-08-21T08:42:43.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/21/first-us-deportees-arrive-in-liberia-under-controversial-third-country-deal/",
@@ -940,7 +1010,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/21/first-us-deportees-arrive-in-liberia-under-controversial-third-country-deal/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-21T05:07:21.000Z"
+    "publishedAt": "2026-08-21T05:07:21.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428245/imf-in-senegal-the-3-key-issues-to-break-the-hidden-debt-deadlock/",
@@ -957,7 +1028,8 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428245/imf-in-senegal-the-3-key-issues-to-break-the-hidden-debt-deadlock/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-21T05:00:00.000Z"
+    "publishedAt": "2026-08-21T05:00:00.000Z",
+    "exchanges": []
   },
   {
     "id": "fed-https://www.federalreserve.gov/newsevents/pressreleases/orders20260820a.htm",
@@ -974,7 +1046,8 @@ var NEWS_ITEMS = [
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260820a.htm",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-20T20:00:00.000Z"
+    "publishedAt": "2026-08-20T20:00:00.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428110/grey-hair-black-gold-nigerias-oil-industry-calls-back-retirees-as-skills-pipeline-falters/",
@@ -991,7 +1064,8 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428110/grey-hair-black-gold-nigerias-oil-industry-calls-back-retirees-as-skills-pipeline-falters/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-20T17:00:00.000Z"
+    "publishedAt": "2026-08-20T17:00:00.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/20/chinese-court-sentences-founder-of-troubled-property-developer-evergrande-to-life-in-priso/",
@@ -1008,7 +1082,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/20/chinese-court-sentences-founder-of-troubled-property-developer-evergrande-to-life-in-priso/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-20T16:29:20.000Z"
+    "publishedAt": "2026-08-20T16:29:20.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/20/us-national-debt-tops-40-trillion-dollars-for-first-time/",
@@ -1025,7 +1100,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/20/us-national-debt-tops-40-trillion-dollars-for-first-time/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-20T15:23:21.000Z"
+    "publishedAt": "2026-08-20T15:23:21.000Z",
+    "exchanges": []
   },
   {
     "id": "fed-https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260820b.htm",
@@ -1042,7 +1118,8 @@ var NEWS_ITEMS = [
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260820b.htm",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-20T15:00:00.000Z"
+    "publishedAt": "2026-08-20T15:00:00.000Z",
+    "exchanges": []
   },
   {
     "id": "fed-https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260820a.htm",
@@ -1059,7 +1136,8 @@ var NEWS_ITEMS = [
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260820a.htm",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-20T15:00:00.000Z"
+    "publishedAt": "2026-08-20T15:00:00.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/20/dr-congo-prosecutors-seek-15-year-prison-sentence-for-ex-justice-minister/",
@@ -1076,7 +1154,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/20/dr-congo-prosecutors-seek-15-year-prison-sentence-for-ex-justice-minister/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-20T14:42:54.000Z"
+    "publishedAt": "2026-08-20T14:42:54.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/20/reuters-continental-confederations-in-talks-to-oust-fifa-boss-infantino/",
@@ -1093,7 +1172,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/20/reuters-continental-confederations-in-talks-to-oust-fifa-boss-infantino/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-20T14:33:56.000Z"
+    "publishedAt": "2026-08-20T14:33:56.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/20/in-senegals-saint-louis-traces-of-slave-trading-past-are-being-erased/",
@@ -1110,7 +1190,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/20/in-senegals-saint-louis-traces-of-slave-trading-past-are-being-erased/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-20T13:13:09.000Z"
+    "publishedAt": "2026-08-20T13:13:09.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428202/oil-niger-bets-1-9bn-on-zimar-a-canadian-group-with-no-verifiable-track-record/",
@@ -1127,7 +1208,8 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428202/oil-niger-bets-1-9bn-on-zimar-a-canadian-group-with-no-verifiable-track-record/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-20T12:00:00.000Z"
+    "publishedAt": "2026-08-20T12:00:00.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/20/uaes-indefinite-trade-embargo-puts-further-pressure-on-iranian-economy/",
@@ -1144,7 +1226,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/20/uaes-indefinite-trade-embargo-puts-further-pressure-on-iranian-economy/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-20T11:20:33.000Z"
+    "publishedAt": "2026-08-20T11:20:33.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/20/former-liberian-vice-president-charged-in-transnational-drug-probe/",
@@ -1161,7 +1244,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/20/former-liberian-vice-president-charged-in-transnational-drug-probe/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-20T08:53:46.000Z"
+    "publishedAt": "2026-08-20T08:53:46.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428066/mining-education-legitimacy-zambias-hichilema-plots-out-his-second-term/",
@@ -1178,7 +1262,8 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428066/mining-education-legitimacy-zambias-hichilema-plots-out-his-second-term/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-20T05:00:00.000Z"
+    "publishedAt": "2026-08-20T05:00:00.000Z",
+    "exchanges": []
   },
   {
     "id": "fed-https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm",
@@ -1195,7 +1280,8 @@ var NEWS_ITEMS = [
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-19T18:00:00.000Z"
+    "publishedAt": "2026-08-19T18:00:00.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/19/inflation-and-security-top-voter-concerns-as-nigeria-election-campaign-kicks-off/",
@@ -1212,7 +1298,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/19/inflation-and-security-top-voter-concerns-as-nigeria-election-campaign-kicks-off/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-19T16:35:52.000Z"
+    "publishedAt": "2026-08-19T16:35:52.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/19/south-africa-consumer-inflation-rate-eases-in-july-for-first-time-in-five-months/",
@@ -1229,7 +1316,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/19/south-africa-consumer-inflation-rate-eases-in-july-for-first-time-in-five-months/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-19T15:27:30.000Z"
+    "publishedAt": "2026-08-19T15:27:30.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/19/russia-and-ukraine-exchange-103-prisoners-each-in-latest-swap/",
@@ -1246,7 +1334,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/19/russia-and-ukraine-exchange-103-prisoners-each-in-latest-swap/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-19T14:14:20.000Z"
+    "publishedAt": "2026-08-19T14:14:20.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/19/liberia-agrees-to-accept-up-to-1200-us-deportees-under-trump-migration-deal/",
@@ -1263,7 +1352,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/19/liberia-agrees-to-accept-up-to-1200-us-deportees-under-trump-migration-deal/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-19T12:32:13.000Z"
+    "publishedAt": "2026-08-19T12:32:13.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/19/nigeria-election-2027-can-tinubu-win-a-second-term-as-cost-of-living-bites/",
@@ -1280,13 +1370,14 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/19/nigeria-election-2027-can-tinubu-win-a-second-term-as-cost-of-living-bites/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-19T12:23:19.000Z"
+    "publishedAt": "2026-08-19T12:23:19.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/428065/drc-with-starlink-mobile-is-airtel-poised-to-shake-up-the-market/",
     "country": "Democratic Republic of the Congo",
     "countryCode": "CD",
-    "exchange": "n/a",
+    "exchange": "NGX",
     "sector": "Communication Services",
     "industry": "Telecom Services",
     "newsType": "Macro Data",
@@ -1297,7 +1388,10 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/428065/drc-with-starlink-mobile-is-airtel-poised-to-shake-up-the-market/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-19T12:00:00.000Z"
+    "publishedAt": "2026-08-19T12:00:00.000Z",
+    "exchanges": [
+      "NGX"
+    ]
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/427858/super-el-nino-puts-ghanas-cocoa-comeback-at-risk-as-output-set-to-fall-16/",
@@ -1314,7 +1408,8 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/427858/super-el-nino-puts-ghanas-cocoa-comeback-at-risk-as-output-set-to-fall-16/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-19T07:00:00.000Z"
+    "publishedAt": "2026-08-19T07:00:00.000Z",
+    "exchanges": []
   },
   {
     "id": "wb-AGO-FP.CPI.TOTL.ZG-2025",
@@ -1331,7 +1426,8 @@ var NEWS_ITEMS = [
     "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=AGO",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T21:31:06.301Z"
+    "publishedAt": "2026-08-18T21:31:06.301Z",
+    "exchanges": []
   },
   {
     "id": "wb-AGO-NY.GDP.MKTP.KD.ZG-2025",
@@ -1348,7 +1444,8 @@ var NEWS_ITEMS = [
     "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=AGO",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T21:31:06.214Z"
+    "publishedAt": "2026-08-18T21:31:06.214Z",
+    "exchanges": []
   },
   {
     "id": "wb-CIV-FP.CPI.TOTL.ZG-2025",
@@ -1365,7 +1462,8 @@ var NEWS_ITEMS = [
     "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CIV",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T21:31:06.148Z"
+    "publishedAt": "2026-08-18T21:31:06.148Z",
+    "exchanges": []
   },
   {
     "id": "wb-CIV-NY.GDP.MKTP.KD.ZG-2025",
@@ -1382,7 +1480,8 @@ var NEWS_ITEMS = [
     "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CIV",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T21:31:06.072Z"
+    "publishedAt": "2026-08-18T21:31:06.072Z",
+    "exchanges": []
   },
   {
     "id": "wb-TZA-FP.CPI.TOTL.ZG-2025",
@@ -1399,7 +1498,8 @@ var NEWS_ITEMS = [
     "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=TZA",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T21:31:06.000Z"
+    "publishedAt": "2026-08-18T21:31:06.000Z",
+    "exchanges": []
   },
   {
     "id": "wb-TZA-NY.GDP.MKTP.KD.ZG-2025",
@@ -1416,7 +1516,8 @@ var NEWS_ITEMS = [
     "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=TZA",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T21:31:05.936Z"
+    "publishedAt": "2026-08-18T21:31:05.936Z",
+    "exchanges": []
   },
   {
     "id": "wb-ETH-FP.CPI.TOTL.ZG-2025",
@@ -1433,7 +1534,8 @@ var NEWS_ITEMS = [
     "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ETH",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T21:31:05.866Z"
+    "publishedAt": "2026-08-18T21:31:05.866Z",
+    "exchanges": []
   },
   {
     "id": "wb-ETH-NY.GDP.MKTP.KD.ZG-2025",
@@ -1450,7 +1552,8 @@ var NEWS_ITEMS = [
     "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ETH",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T21:31:05.796Z"
+    "publishedAt": "2026-08-18T21:31:05.796Z",
+    "exchanges": []
   },
   {
     "id": "wb-MAR-FP.CPI.TOTL.ZG-2025",
@@ -1467,7 +1570,8 @@ var NEWS_ITEMS = [
     "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MAR",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T21:31:05.671Z"
+    "publishedAt": "2026-08-18T21:31:05.671Z",
+    "exchanges": []
   },
   {
     "id": "wb-MAR-NY.GDP.MKTP.KD.ZG-2025",
@@ -1484,7 +1588,8 @@ var NEWS_ITEMS = [
     "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MAR",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T21:31:05.603Z"
+    "publishedAt": "2026-08-18T21:31:05.603Z",
+    "exchanges": []
   },
   {
     "id": "wb-GHA-FP.CPI.TOTL.ZG-2025",
@@ -1501,7 +1606,8 @@ var NEWS_ITEMS = [
     "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GHA",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T21:31:05.521Z"
+    "publishedAt": "2026-08-18T21:31:05.521Z",
+    "exchanges": []
   },
   {
     "id": "wb-GHA-NY.GDP.MKTP.KD.ZG-2025",
@@ -1518,7 +1624,8 @@ var NEWS_ITEMS = [
     "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GHA",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T21:31:05.408Z"
+    "publishedAt": "2026-08-18T21:31:05.408Z",
+    "exchanges": []
   },
   {
     "id": "wb-EGY-FP.CPI.TOTL.ZG-2025",
@@ -1535,7 +1642,8 @@ var NEWS_ITEMS = [
     "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=EGY",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T21:31:05.309Z"
+    "publishedAt": "2026-08-18T21:31:05.309Z",
+    "exchanges": []
   },
   {
     "id": "wb-EGY-NY.GDP.MKTP.KD.ZG-2025",
@@ -1552,7 +1660,8 @@ var NEWS_ITEMS = [
     "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=EGY",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T21:31:05.210Z"
+    "publishedAt": "2026-08-18T21:31:05.210Z",
+    "exchanges": []
   },
   {
     "id": "wb-KEN-FP.CPI.TOTL.ZG-2025",
@@ -1569,7 +1678,8 @@ var NEWS_ITEMS = [
     "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=KEN",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T21:31:05.040Z"
+    "publishedAt": "2026-08-18T21:31:05.040Z",
+    "exchanges": []
   },
   {
     "id": "wb-KEN-NY.GDP.MKTP.KD.ZG-2025",
@@ -1586,7 +1696,8 @@ var NEWS_ITEMS = [
     "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=KEN",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T21:31:04.959Z"
+    "publishedAt": "2026-08-18T21:31:04.959Z",
+    "exchanges": []
   },
   {
     "id": "wb-ZAF-FP.CPI.TOTL.ZG-2025",
@@ -1603,7 +1714,8 @@ var NEWS_ITEMS = [
     "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ZAF",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T21:31:04.897Z"
+    "publishedAt": "2026-08-18T21:31:04.897Z",
+    "exchanges": []
   },
   {
     "id": "wb-ZAF-NY.GDP.MKTP.KD.ZG-2025",
@@ -1620,7 +1732,8 @@ var NEWS_ITEMS = [
     "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ZAF",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T21:31:04.816Z"
+    "publishedAt": "2026-08-18T21:31:04.816Z",
+    "exchanges": []
   },
   {
     "id": "wb-NGA-FP.CPI.TOTL.ZG-2025",
@@ -1637,7 +1750,8 @@ var NEWS_ITEMS = [
     "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=NGA",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T21:31:04.710Z"
+    "publishedAt": "2026-08-18T21:31:04.710Z",
+    "exchanges": []
   },
   {
     "id": "wb-NGA-NY.GDP.MKTP.KD.ZG-2025",
@@ -1654,7 +1768,8 @@ var NEWS_ITEMS = [
     "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=NGA",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T21:31:04.620Z"
+    "publishedAt": "2026-08-18T21:31:04.620Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/427941/ghanas-1m-holy-rain-scandal-who-took-the-aksa-energy-bribes/",
@@ -1671,13 +1786,14 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/427941/ghanas-1m-holy-rain-scandal-who-took-the-aksa-energy-bribes/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T16:00:00.000Z"
+    "publishedAt": "2026-08-18T16:00:00.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/427958/absa-group-to-earn-15-5m-dividend-from-kenyan-subsidiary-ahead-of-stake-increase/",
     "country": "South Africa",
     "countryCode": "ZA",
-    "exchange": "n/a",
+    "exchange": "JSE / NSE Kenya",
     "sector": "Financials",
     "industry": "Banking",
     "newsType": "Deal",
@@ -1688,7 +1804,11 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/427958/absa-group-to-earn-15-5m-dividend-from-kenyan-subsidiary-ahead-of-stake-increase/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T15:10:16.000Z"
+    "publishedAt": "2026-08-18T15:10:16.000Z",
+    "exchanges": [
+      "JSE",
+      "NSE Kenya"
+    ]
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/18/russia-ghana-discuss-trade-and-recruitment-of-citizens-for-ukraine-war/",
@@ -1705,7 +1825,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/18/russia-ghana-discuss-trade-and-recruitment-of-citizens-for-ukraine-war/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T09:17:38.000Z"
+    "publishedAt": "2026-08-18T09:17:38.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/18/zambias-hichilema-wins-re-election-with-60-of-vote/",
@@ -1722,7 +1843,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/18/zambias-hichilema-wins-re-election-with-60-of-vote/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T07:42:04.000Z"
+    "publishedAt": "2026-08-18T07:42:04.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/427840/how-african-debt-is-winning-over-investors/",
@@ -1739,7 +1861,8 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/427840/how-african-debt-is-winning-over-investors/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T07:41:13.000Z"
+    "publishedAt": "2026-08-18T07:41:13.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/427810/dangote-vitol-alpha-mbm-who-will-win-east-africas-oil-refinery-race/",
@@ -1756,7 +1879,8 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/427810/dangote-vitol-alpha-mbm-who-will-win-east-africas-oil-refinery-race/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T06:00:00.000Z"
+    "publishedAt": "2026-08-18T06:00:00.000Z",
+    "exchanges": []
   },
   {
     "id": "the-africa-report-https://www.theafricareport.com/427748/south-africas-grain-fortress-faces-regional-deficit-strain-due-to-super-el-nino/",
@@ -1773,7 +1897,8 @@ var NEWS_ITEMS = [
     "url": "https://www.theafricareport.com/427748/south-africas-grain-fortress-faces-regional-deficit-strain-due-to-super-el-nino/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-18T05:00:00.000Z"
+    "publishedAt": "2026-08-18T05:00:00.000Z",
+    "exchanges": []
   },
   {
     "id": "africanews-http://www.africanews.com/2026/08/17/ebola-water-scarcity-hampers-control-efforts-in-epicentre/",
@@ -1790,7 +1915,8 @@ var NEWS_ITEMS = [
     "url": "http://www.africanews.com/2026/08/17/ebola-water-scarcity-hampers-control-efforts-in-epicentre/",
     "tickers": [],
     "portfolio": false,
-    "publishedAt": "2026-08-17T13:31:01.000Z"
+    "publishedAt": "2026-08-17T13:31:01.000Z",
+    "exchanges": []
   }
 ];
 

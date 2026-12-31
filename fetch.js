@@ -314,7 +314,11 @@ function mergeAndPrune(existingItems, freshItems) {
 
   let merged = Array.from(byId.values());
   const cutoff = Date.now() - RETENTION_DAYS * 24 * 60 * 60 * 1000;
+  // World Bank and BLS figures keep their first-seen date until the number
+  // changes, so age must not drop one the source still reports.
+  const currentFigures = new Set(freshItems.map((it) => it.id).filter((id) => /^(wb|bls)-/.test(id)));
   merged = merged.filter((it) => {
+    if (currentFigures.has(it.id)) return true;
     const t = new Date(it.publishedAt).getTime();
     return isNaN(t) ? true : t >= cutoff;
   });
@@ -399,4 +403,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { loadStore, writeOutputs };
+module.exports = { loadStore, mergeAndPrune, writeOutputs };

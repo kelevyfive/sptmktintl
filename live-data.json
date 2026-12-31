@@ -1,5 +1,5 @@
 {
-  "lastFetchedAt": "2026-12-31T15:27:53.264Z",
+  "lastFetchedAt": "2026-12-31T18:56:09.954Z",
   "items": [
     {
       "id": "wb-AGO-FP.CPI.TOTL.ZG-2025",
@@ -683,42 +683,6 @@
       "tickers": [],
       "portfolio": false,
       "publishedAt": "2026-12-17T20:30:00.000Z",
-      "exchanges": []
-    },
-    {
-      "id": "fed-https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-      "country": "Regional",
-      "countryCode": "US",
-      "exchange": "n/a",
-      "sector": "Macro",
-      "industry": "Enforcement Actions",
-      "newsType": "Regulatory",
-      "headline": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-      "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-      "story": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-      "tickers": [],
-      "portfolio": false,
-      "publishedAt": "2026-12-17T16:00:00.000Z",
-      "exchanges": []
-    },
-    {
-      "id": "fed-https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-      "country": "Regional",
-      "countryCode": "US",
-      "exchange": "n/a",
-      "sector": "Macro",
-      "industry": "Enforcement Actions",
-      "newsType": "Regulatory",
-      "headline": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-      "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-      "story": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-      "tickers": [],
-      "portfolio": false,
-      "publishedAt": "2026-12-17T16:00:00.000Z",
       "exchanges": []
     }
   ]

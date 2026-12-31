@@ -70,6 +70,7 @@ See `fetch.js` for detailed patterns on how each source type is integrated.
 
 - **`fetch.js`** — Daily fetcher that pulls from all 5 sources, parses/classifies data, merges with existing `live-data.json`, outputs `live-data.js` for the frontend
 - **`classify.js`** — Keyword-based country/sector/industry/news-type tagger (no AI, free, always works)
+- **`exchanges.js`** — Stock-exchange tagger behind the exchange filters; `node retag.js` re-applies it to stored stories without fetching
 - **`app.js`** — Frontend renderer: loads `live-data.js`, filters/groups by country/sector/industry, renders the UI
 - **`index.html`, `styles.css`** — Static UI
 - **`.github/workflows/fetch-data.yml`** — GitHub Actions workflow that runs `fetch.js` daily at 7:30 AM EDT and publishes to GitHub Pages

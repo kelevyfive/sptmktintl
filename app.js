@@ -44,7 +44,7 @@
 
   function buildPills() {
     const exchanges = Array.from(
-      new Set(NEWS_ITEMS.map((i) => i.exchange).filter((e) => e && !e.startsWith("n/a")))
+      new Set(NEWS_ITEMS.flatMap((i) => i.exchanges || []))
     ).sort();
     const pills = ["All", ...exchanges, "My Holdings"];
     pillRowEl.innerHTML = "";
@@ -63,7 +63,7 @@
   function matchesPill(item) {
     if (state.pill === "All") return true;
     if (state.pill === "My Holdings") return !!item.portfolio;
-    return item.exchange === state.pill;
+    return (item.exchanges || []).includes(state.pill);
   }
 
   function matchesQuery(item) {

@@ -1,6 +1,42 @@
 {
-  "lastFetchedAt": "2027-01-01T18:58:39.212Z",
+  "lastFetchedAt": "2027-01-02T17:30:02.273Z",
   "items": [
+    {
+      "id": "africanews-http://www.africanews.com/2027/01/02/one-year-after-maduros-ouster-venezuela-faces-an-uncertain-future/",
+      "country": "Regional",
+      "countryCode": "—",
+      "exchange": "n/a",
+      "sector": "General",
+      "industry": "General News",
+      "newsType": "Macro Data",
+      "headline": "One year after Maduro’s ouster, Venezuela faces an uncertain future",
+      "summary": "A nation-wide campaing called \"Venezuela reborn\" is being promoted by the government shortly after the earthquake. But it has extended to the government's economic plan for the country.",
+      "story": "A nation-wide campaing called \"Venezuela reborn\" is being promoted by the government shortly after the earthquake. But it has extended to the government's economic plan for the country.",
+      "source": "Africanews",
+      "url": "http://www.africanews.com/2027/01/02/one-year-after-maduros-ouster-venezuela-faces-an-uncertain-future/",
+      "tickers": [],
+      "portfolio": false,
+      "publishedAt": "2027-01-02T13:06:00.000Z",
+      "exchanges": []
+    },
+    {
+      "id": "africanews-http://www.africanews.com/2027/01/02/the-us-and-israel-launch-new-joint-strikes-against-iran-on-saturday/",
+      "country": "Regional",
+      "countryCode": "—",
+      "exchange": "n/a",
+      "sector": "General",
+      "industry": "General News",
+      "newsType": "Macro Data",
+      "headline": "The U.S. and Israel launch new joint strikes against Iran on Saturday",
+      "summary": "The U.S. and Israel launched new joint strikes against Iran on Saturday, targeting the country's supreme leader and other senior officials, as well as military and nuclear sites, marking a return to…",
+      "story": "The U.S. and Israel launched new joint strikes against Iran on Saturday, targeting the country's supreme leader and other senior officials, as well as military and nuclear sites, marking a return to major operations after a months-long lull in the 10-month-old war that has upended the global economy",
+      "source": "Africanews",
+      "url": "http://www.africanews.com/2027/01/02/the-us-and-israel-launch-new-joint-strikes-against-iran-on-saturday/",
+      "tickers": [],
+      "portfolio": false,
+      "publishedAt": "2027-01-02T08:13:05.000Z",
+      "exchanges": []
+    },
     {
       "id": "africanews-http://www.africanews.com/2027/01/01/cape-town-welcomes-2027-with-fireworks-as-world-celebrates-new-year/",
       "country": "South Africa",
